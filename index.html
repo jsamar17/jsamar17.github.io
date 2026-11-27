@@ -1,12 +1,112 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <title>J's rclone</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="KoaOAsXnYYs7DCZUd6Ff75QwLjNdcqRF2iFD6-4WVD8">
+<title>J's rclone — back up your Google Drive to your own computer</title>
+<meta name="description" content="J's rclone is a desktop application that downloads a Google Drive account to a folder on the user's own computer. It runs entirely on the user's machine and has no server.">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>J's rclone</h1>
-  <p>A personal tool that uses rclone to download and back up Google Drive files.</p>
-  <p><a href="privacy.html">Privacy Policy</a></p>
+
+<header>
+  <h1>J&rsquo;s rclone</h1>
+  <p class="tagline">A desktop application that downloads your Google Drive to a folder on your own computer.</p>
+</header>
+
+<main>
+
+<section>
+  <h2>What this application does</h2>
+  <p>
+    J&rsquo;s rclone is a macOS desktop application for making a complete local
+    copy of a Google Drive account. You connect a Google account, choose a
+    destination folder on your computer, and the application downloads the
+    files into it.
+  </p>
+  <p>
+    It is built on <a href="https://rclone.org/" rel="noopener">rclone</a>, an
+    open-source file transfer tool, which is bundled inside the application. It
+    is intended for people who want their Drive contents stored locally &mdash;
+    for archival, for migration away from Google Drive, or simply to hold a
+    backup that does not depend on a cloud account remaining open.
+  </p>
+</section>
+
+<section>
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li>
+      <strong>Connect a Google account.</strong> The application opens Google&rsquo;s
+      own sign-in page in your browser. You grant access there; the application
+      never sees your Google password.
+    </li>
+    <li>
+      <strong>Choose what to download.</strong> Pick a destination folder and
+      select the file formats Google Docs, Sheets, and Slides should be
+      converted to &mdash; for example Word, Excel, and PowerPoint, or PDF.
+    </li>
+    <li>
+      <strong>Run the import.</strong> Files are copied from Drive to the folder
+      you chose. Progress is shown as it runs, and a report afterwards lists
+      anything that could not be downloaded and why.
+    </li>
+  </ol>
+</section>
+
+<section>
+  <h2>Where your data goes</h2>
+  <p class="callout">
+    Nowhere except your own computer. This application has no server, no
+    account system, and no analytics. Your files travel directly from Google
+    to the folder you selected.
+  </p>
+  <p>
+    The developer has no access to your files, your Google account, or any
+    record that you used the application. Full detail is in the
+    <a href="privacy.html">Privacy Policy</a>.
+  </p>
+</section>
+
+<section>
+  <h2>Google account access</h2>
+  <p>
+    To download your files, the application asks Google for permission to read
+    your Google Drive. You are shown exactly what is being requested on
+    Google&rsquo;s own consent screen before anything is granted, and you can
+    withdraw that permission at any time at
+    <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>.
+  </p>
+  <p>
+    The <a href="privacy.html">Privacy Policy</a> explains precisely which
+    permission is requested, what it is used for, and what is &mdash; and is not
+    &mdash; done with the data.
+  </p>
+</section>
+
+<section>
+  <h2>Availability</h2>
+  <p>
+    This is a small application distributed directly by its developer rather
+    than through an app store. It is not a commercial product and is not
+    offered for sale.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  <nav>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+    <a href="https://github.com/jsamar17/J-rclone-app" rel="noopener">Source &amp; hosting info</a>
+  </nav>
+  <p class="contact">
+    Developer contact:
+    <a href="mailto:jonathanamar28@gmail.com">jonathanamar28@gmail.com</a>
+  </p>
+</footer>
+
 </body>
 </html>

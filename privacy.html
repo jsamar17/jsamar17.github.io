@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — J's rclone</title>
+<meta name="description" content="How J's rclone accesses, uses, stores, and shares Google user data.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <p class="breadcrumb"><a href="index.html">&larr; J&rsquo;s rclone</a></p>
+  <h1>Privacy Policy</h1>
+  <p class="tagline">Effective 17 November 2026. Last updated 17 November 2026.</p>
+</header>
+
+<main>
+
+<section>
+  <h2>Summary</h2>
+  <p class="callout">
+    J&rsquo;s rclone runs entirely on your own computer. It has no server, no
+    database, and no analytics. Your Google Drive files are transferred
+    directly from Google to a folder you choose on your own machine. The
+    developer never receives, stores, or has any means of accessing your
+    files, your Google account, or your activity.
+  </p>
+  <p>
+    The sections below set out the detail required by the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>,
+    including how the application accesses, uses, stores, and shares Google
+    user data.
+  </p>
+</section>
+
+<section>
+  <h2>Who operates this application</h2>
+  <p>
+    J&rsquo;s rclone is developed and distributed by an individual developer,
+    Jonathan Amar, who can be reached at
+    <a href="mailto:jonathanamar28@gmail.com">jonathanamar28@gmail.com</a>.
+    There is no company, no staff, and no third-party processor involved in
+    its operation.
+  </p>
+</section>
+
+<section>
+  <h2>What Google data the application accesses</h2>
+  <p>
+    When you connect a Google account, the application requests a single
+    Google Drive permission:
+  </p>
+  <table class="scopes">
+    <thead>
+      <tr><th>Scope</th><th>What it permits</th><th>Why it is needed</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>https://www.googleapis.com/auth/drive</code></td>
+        <td>See, edit, create, and delete all of your Google Drive files.</td>
+        <td>
+          To list every item in your Drive and download it, including files
+          shared with you and files in shared drives, and to export Google
+          Docs, Sheets, and Slides into the formats you select.
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    <strong>On the breadth of this permission.</strong> This scope grants more
+    access than the application exercises. In practice the application only
+    <em>reads</em> from Drive: it lists files and downloads copies of them. It
+    does not create, modify, or delete anything in your Google Drive, and it
+    has no feature that uploads to or writes to Drive.
+  </p>
+  <p>
+    This scope is requested because the underlying transfer engine
+    (<a href="https://rclone.org/" rel="noopener">rclone</a>) is configured
+    with full Drive access by default, which is what allows it to reliably
+    enumerate and export every item type &mdash; including files shared with
+    you and native Google formats &mdash; in a single pass. Reducing this to a
+    read-only scope is a known improvement and is intended for a future
+    release.
+  </p>
+  <p>
+    Regardless of what the permission technically allows, the application&rsquo;s
+    use of it is limited to the read-and-download behaviour described in this
+    policy, as required by the Limited Use section below.
+  </p>
+</section>
+
+<section>
+  <h2>How Google data is used</h2>
+  <p>Google user data obtained through this application is used for exactly one purpose: to copy your files from your Google Drive to a folder on your computer, at your request. Specifically:</p>
+  <ul>
+    <li><strong>File listings</strong> (names, folder structure, file types, sizes, and modification times) are read to determine what to download and to show you progress and results.</li>
+    <li><strong>File contents</strong> are downloaded and written to the destination folder you select.</li>
+    <li><strong>Google Docs, Sheets, and Slides</strong> are exported through Google&rsquo;s own export function into the formats you choose, then saved to the same folder.</li>
+    <li><strong>Your account email address</strong> is read so the application can label the connected account in its own interface, allowing you to tell multiple connected accounts apart.</li>
+  </ul>
+  <p>
+    Google user data is <strong>not</strong> used for advertising, profiling,
+    marketing, resale, credit assessment, training machine-learning or
+    artificial-intelligence models, or any purpose unrelated to the file
+    transfer you initiate.
+  </p>
+</section>
+
+<section>
+  <h2>How Google data is stored</h2>
+  <p>Everything is stored locally on your own computer. Nothing is stored by the developer or on any server.</p>
+  <table class="scopes">
+    <thead>
+      <tr><th>What</th><th>Where it is stored</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Your downloaded files</td>
+        <td>The destination folder you chose, on your computer.</td>
+      </tr>
+      <tr>
+        <td>Your Google authorisation token</td>
+        <td>
+          rclone&rsquo;s configuration file in your own user account
+          (<code>~/.config/rclone/rclone.conf</code>), readable only by your
+          operating-system user.
+        </td>
+      </tr>
+      <tr>
+        <td>The connected account&rsquo;s email and your chosen settings</td>
+        <td>
+          The application&rsquo;s data folder in your own user account
+          (<code>~/Library/Application&nbsp;Support/DriveMigrationTool</code> on macOS).
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    Because this data is held in your own user account, it is protected by your
+    computer&rsquo;s own security. The developer has no copy of it and no means
+    of retrieving it.
+  </p>
+  <p>
+    <strong>Retention.</strong> The developer retains no Google user data at
+    all, so there is no retention period to state. Data on your computer
+    remains until you delete it; see <a href="#deleting">Deleting your data</a>.
+  </p>
+</section>
+
+<section>
+  <h2>How Google data is shared</h2>
+  <p class="callout">
+    Google user data obtained by this application is <strong>never</strong>
+    transferred to the developer or to any other party.
+  </p>
+  <p>
+    There are no third-party recipients, no sub-processors, no analytics or
+    crash-reporting services, no advertising networks, and no cloud storage
+    operated by the developer. The only network connection the application
+    makes with your data is directly between your computer and Google&rsquo;s
+    own servers, to perform the download you asked for.
+  </p>
+  <p>
+    Your data is not sold, rented, or disclosed to anyone. The developer holds
+    no Google user data and therefore could not disclose it even if compelled
+    to.
+  </p>
+</section>
+
+<section id="limited-use">
+  <h2>Limited Use disclosure</h2>
+  <p>
+    J&rsquo;s rclone&rsquo;s use and transfer of information received from
+    Google APIs adheres to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy#additional_requirements_for_specific_api_scopes" rel="noopener">Google
+    API Services User Data Policy</a>, including the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy#limited-use" rel="noopener">Limited Use</a>
+    requirements.
+  </p>
+  <p>Specifically, this application:</p>
+  <ul>
+    <li>Limits its use of Google user data to providing or improving the user-facing feature that is prominent in its interface &mdash; downloading your Drive files to your computer.</li>
+    <li>Does not transfer Google user data to others, except as necessary to provide that feature, to comply with applicable law, or as part of a merger, acquisition, or sale of assets with your explicit prior consent.</li>
+    <li>Does not use Google user data for serving advertisements of any kind, including personalised, retargeted, or interest-based advertising.</li>
+    <li>Does not allow humans to read Google user data, unless you have given explicit consent for specific data, it is necessary for security purposes such as investigating abuse, it is required to comply with applicable law, or the data has been aggregated and anonymised for internal operations. In practice none of these occur, because the developer never receives your data.</li>
+    <li>Does not use Google user data to develop, improve, or train generalised or non-personalised artificial-intelligence or machine-learning models.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Withdrawing access</h2>
+  <p>
+    You can revoke this application&rsquo;s access to your Google account at any
+    time, independently of the application itself, at
+    <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>.
+    Revoking access immediately prevents any further access to your Drive.
+    Files already downloaded to your computer are unaffected and remain yours.
+  </p>
+</section>
+
+<section id="deleting">
+  <h2>Deleting your data</h2>
+  <p>Because everything is local, you remove it yourself and it is gone permanently:</p>
+  <ul>
+    <li><strong>Downloaded files:</strong> delete the destination folder.</li>
+    <li><strong>Saved account and settings:</strong> delete the application&rsquo;s data folder, <code>~/Library/Application&nbsp;Support/DriveMigrationTool</code>.</li>
+    <li><strong>Stored authorisation token:</strong> delete the relevant entry from <code>~/.config/rclone/rclone.conf</code>, or use the application&rsquo;s own reset function. Revoking access at the link above is the more thorough step, as it invalidates the token at Google.</li>
+  </ul>
+  <p>
+    There is no request to make of the developer, because the developer holds
+    nothing to delete.
+  </p>
+</section>
+
+<section>
+  <h2>Children</h2>
+  <p>
+    This application is not directed at children and is not intended for use by
+    anyone under 13.
+  </p>
+</section>
+
+<section>
+  <h2>Changes to this policy</h2>
+  <p>
+    If this policy changes, the revised version will be published at this same
+    address with an updated date at the top. Material changes to how Google
+    user data is handled will be reflected here before taking effect.
+  </p>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>
+    Questions about this policy or about how your data is handled:
+    <a href="mailto:jonathanamar28@gmail.com">jonathanamar28@gmail.com</a>.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="terms.html">Terms of Service</a>
+    <a href="https://github.com/jsamar17/J-rclone-app" rel="noopener">Source &amp; hosting info</a>
+  </nav>
+  <p class="contact">
+    Developer contact:
+    <a href="mailto:jonathanamar28@gmail.com">jonathanamar28@gmail.com</a>
+  </p>
+</footer>
+
+</body>
+</html>
